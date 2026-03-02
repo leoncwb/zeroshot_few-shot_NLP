@@ -1,0 +1,16 @@
+# Environment
+venv/
+venv311/
+__pycache__/
+*.pyc
+
+# Dataset
+test/
+val/
+outputs/
+
+# Installers
+Miniconda3-latest-Linux-x86_64.sh
+
+# OS
+.DS_Store
